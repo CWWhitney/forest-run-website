@@ -4,6 +4,8 @@ baseURL = "https://forestrun.org/"
 languageCode = "en-us"
 title = "Forest Run"
 theme = "beautifulhugo"
+# Image processing on Netlify's cold cache can exceed the 30s default
+timeout = "300s"
 
 [markup]
   [markup.goldmark]
