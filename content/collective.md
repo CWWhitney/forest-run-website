@@ -8,19 +8,15 @@ draft: false
 
 {{< img src="tree_runner.jpg" alt="A runner among trees" >}}
 
-## Two parts
+## How it is organized
 
 **Forest Run Collective LLC** owns and runs the place: it rents the sauna and looks after the land and buildings.
 
-**Forest Run NGO** is the non-profit side we are preparing, for work done for the community rather than for income. {{< todo >}}legal status and wording: registered yet, in which country{{< /todo >}}
+**Forest Run** is organized as a public benefit corporation under North Dakota law, for the purpose of fitness and wellness. {{< todo >}}how the NGO relates to the PBC, and whether to keep the name "Forest Run NGO"{{< /todo >}}
 
 ## What we hope to do
 
-{{< todo >}}confirm or replace these placeholders{{< /todo >}}
-
-- Trail running and coaching, led by Cory, a running coach and ultra runner.
-- Workshops on building with simple geometry, drawing on Joel's design and book.
-- A place for community days, retreats and recovery.
+Our purpose is fitness and wellness: movement outdoors, running and coaching led by Cory, and a calm place to recover and gather. {{< todo >}}specific programmes, when decided{{< /todo >}}
 
 Status: in preparation. We will say more when there is more to say.
 

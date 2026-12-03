@@ -15,8 +15,8 @@ draft: false
 <tr><th>Capacity</th><td>Up to six people</td></tr>
 <tr><th>Heat</th><td>Wood-fired stove</td></tr>
 <tr><th>Opens</th><td>January 2027. Until then, visits are by arrangement.</td></tr>
-<tr><th>Day rate</th><td>{{< todo >}}price per day and per group size{{< /todo >}} To be announced. It covers wood, cleaning and upkeep, and we aim to keep it fair.</td></tr>
-<tr><th>Where</th><td>Emery Way, Camden, Maine 04843. {{< todo >}}directions and parking{{< /todo >}}</td></tr>
+<tr><th>Day rate</th><td>$300 per day. It covers wood, cleaning and upkeep, and we aim to keep it fair.</td></tr>
+<tr><th>Where</th><td>Hosmer Pond, by the Snow Bowl, in Camden, Maine. {{< todo >}}directions and parking; exact address to share on booking{{< /todo >}}</td></tr>
 <tr><th>Bring</th><td>{{< todo >}}towels, swimsuit, water, what to wear{{< /todo >}} Towels and water, to begin with.</td></tr>
 </table>
 

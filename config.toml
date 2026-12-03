@@ -13,6 +13,7 @@ theme = "beautifulhugo"
 [Params]
   description = "An icosahedron house, a wood-fired sauna to rent, and the Forest Run Collective, in Camden, Maine."
   showTodo = false
+  disclaimerText = "Forest Run is organized as a public benefit corporation in North Dakota (charter no. 202500160ND) for the purpose of fitness and wellness."
   homeTitle = "Forest Run"
   since = 2019
   email = "cory@forestrun.org"

@@ -16,7 +16,7 @@ An icosahedron has twenty identical triangular faces. Dome builders call this th
 
 ## Joel's design
 
-The design is Joel Whitney's. He is an architect and builder, and he has been drawing and planning these buildings since Cory was a child. He leads the work on site. {{< todo >}}a few sentences on Joel's background and why this shape.{{< /todo >}}
+The design is Joel Whitney's. He is an architect and builder, and he has been drawing and planning these buildings since Cory was a child. He has built houses along the Maine coast for 40 years, and he leads the work on site.
 
 {{< gallery dir="drawings" class="contain" >}}
 house-triangles.jpg | Pencil sketch of the house triangles with dimensions | The 14-foot triangles
@@ -28,7 +28,7 @@ house-wall-section.jpg | Pencil sketch of the wall section with insulation | Wal
 
 ## How it goes together
 
-The structure is a set of identical triangular panels meeting at hubs, closed with roofing and cladding. The full step-by-step is in Joel's book. {{< todo >}}4-6 short steps, e.g. foundation, hubs, panels, frame, weatherproofing, interior.{{< /todo >}}
+Everything starts from the twenty triangles. Identical triangular panels are made to a single pattern and joined at hubs, where the corners of several triangles meet. As the triangles are connected they close into the icosahedron shape, which is then roofed and clad. Each stage is drawn out in Joel's forthcoming book, which sets out the complete procedure.
 
 ## Where it stands
 
