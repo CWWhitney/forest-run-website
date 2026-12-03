@@ -4,7 +4,7 @@ description: "Forest Run in Camden, Maine: an icosahedron house built by hand, a
 draft: false
 ---
 
-<p class="lead-in">Forest Run is a wood-fired sauna and an icosahedron house on Emery Way in Camden, Maine, beside the Camden Snow Bowl. A father and son are building here by hand, to a design Joel has been drawing for decades.</p>
+<p class="lead-in">Forest Run is a wood-fired sauna and an icosahedron house on Emery Way in Camden, Maine, near the Camden Snow Bowl. A father and son are building here by hand, to a design Joel has been drawing for decades.</p>
 
 {{< img src="house/house-frame-interior.jpg" alt="Timber frame of the icosahedron house, seen from inside, open to the sky" eager="true" >}}
 
