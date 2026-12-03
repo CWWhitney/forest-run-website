@@ -13,6 +13,8 @@ theme = "beautifulhugo"
 [Params]
   description = "An icosahedron house, a wood-fired sauna, and a non-profit for fitness and wellness, in Camden, Maine."
   showTodo = false
+  # YouTube ID or URL of the "how we built this" video; the Build page shows it once set
+  buildVideo = ""
   homeTitle = "Forest Run"
   since = 2019
   email = "cory@forestrun.org"

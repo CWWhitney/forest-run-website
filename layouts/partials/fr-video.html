@@ -1,0 +1,8 @@
+{{- $url := printf "https://www.youtube-nocookie.com/embed/%s?autoplay=1&rel=0" .id -}}
+<figure class="fr-video">
+  <button type="button" class="fr-video-play" data-embed="{{ $url }}" data-title="{{ .title }}" aria-label="Play video: {{ .title }}">
+    {{- with .poster }}{{ partial "fr-img.html" (dict "src" . "alt" "") }}{{ end -}}
+    <span class="fr-play-icon" aria-hidden="true">&#9654;</span>
+  </button>
+  <figcaption>{{ .title }}</figcaption>
+</figure>

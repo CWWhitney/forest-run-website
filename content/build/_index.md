@@ -14,6 +14,8 @@ An icosahedron has twenty identical triangular faces. Dome builders call this th
 
 {{< img src="house/house-frame-exterior.jpg" alt="The timber frame of the house among trees" caption="The frame, going up among the trees." >}}
 
+{{< buildvideo >}}
+
 ## Joel's design
 
 The design is Joel Whitney's. He is an architect and builder, and he has been drawing and planning these buildings since Cory was a child. He has built houses along the Maine coast for 40 years, and he leads the work on site.
@@ -41,7 +43,7 @@ Everything starts from the twenty triangles. Identical triangular panels are mad
 </ul>
 
 {{< gallery dir="build" >}}
-IMG_7898.jpg | The house wrapped in plywood, with Joel and Cory beside it | Joel and Cory with the house
+IMG_7898.jpg | The house wrapped in plywood, with Joel and his daughter beside it | Joel and his daughter with the house
 IMG_7821.jpg | Looking up at the roof frame from inside the house, Joel standing on the loft | Inside the frame
 IMG_8449.jpg | The house from below, with ladder and weatherproof wrap | Weatherproofing
 IMG_2857.jpg | Joel on a ladder fixing wrap to the house | Joel at work

@@ -1,0 +1,8 @@
+{{- /* "How we built this" video. Set buildVideo in config.toml to a YouTube ID or URL; renders nothing while empty. */ -}}
+{{- $v := site.Params.buildVideo | default "" -}}
+{{- if $v -}}
+{{- $id := $v -}}
+{{- $m := findRESubmatch `(?:v=|youtu\.be/|embed/|shorts/)([A-Za-z0-9_-]{11})` $v 1 -}}
+{{- if $m }}{{ $id = index (index $m 0) 1 }}{{ end -}}
+{{ partial "fr-video.html" (dict "id" $id "title" "How we built this" "poster" "story-poster.jpg") }}
+{{- end -}}

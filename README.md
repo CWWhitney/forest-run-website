@@ -16,5 +16,7 @@ Put web-sized photos (about 1400px, from `scripts/process-photos.py`) in `assets
 ## Video
 Never commit video. Host on YouTube or Vimeo and use `{{< video id="VIDEOID" title="..." poster="house/poster.jpg" >}}` (`provider="vimeo"` for Vimeo). The embed loads only when clicked.
 
+The "how we built this" story video on The Build page is driven by `buildVideo` in `config.toml` (a YouTube ID or URL, e.g. an unlisted upload). While it is empty nothing is shown. Its poster is `assets/images/story-poster.jpg`.
+
 ## Forms
 Netlify forms: `contact`, `sauna-enquiry`, `forest-run-updates` (shortcode `form`).
