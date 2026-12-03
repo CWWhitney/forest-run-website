@@ -1,0 +1,6 @@
+<figure class="fr-fig{{ with .Get "class" }} {{ . }}{{ end }}">
+  <a href="{{ partial "fr-big.html" (.Get "src") }}" class="fr-zoom">
+    {{- partial "fr-img.html" (dict "src" (.Get "src") "alt" (.Get "alt") "eager" (.Get "eager")) -}}
+  </a>
+  {{- with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

@@ -1,8 +1,20 @@
 # Forest Run website
 
-Source for [forestrun.org](https://forestrun.org): Forest Run in Camden,
-Maine. This is a Hugo site in an RStudio project, served locally with
-blogdown and built by Netlify. Site pages are Markdown in `content/`;
-settings and navigation are in `config.toml`.
+Source for [forestrun.org](https://forestrun.org): the icosahedron build, the sauna (rentals and enquiries) and Forest Run Collective / NGO, in Camden, Maine. Hugo site, built by Netlify (`hugo --gc --minify`).
 
-- Preview locally: `blogdown::serve_site()`
+- Setup: `git submodule update --init` (theme), then `hugo server`.
+- Pages are Markdown in `content/`: `build/` (journal, drawings, photos), `sauna.md`, `collective.md`, `contact.md`. Navigation is in `config.toml`.
+- Owner placeholders: wrapped in `{{< todo >}}...{{< /todo >}}`. They are hidden on the live site; set `showTodo = true` in `config.toml` to see them.
+
+## Photos
+Put web-sized photos (about 1400px, from `scripts/process-photos.py`) in `assets/images/<collection>/`. Keep originals outside the repo. Hugo makes responsive WebP sizes at build time.
+
+- Single: `{{< img src="house/file.jpg" alt="..." caption="..." >}}`
+- Gallery: `{{< gallery dir="house" >}}` with one `file.jpg | alt text | caption` per line (`class="contain"` for drawings).
+- Click opens a lightbox; images are lazy-loaded.
+
+## Video
+Never commit video. Host on YouTube or Vimeo and use `{{< video id="VIDEOID" title="..." poster="house/poster.jpg" >}}` (`provider="vimeo"` for Vimeo). The embed loads only when clicked.
+
+## Forms
+Netlify forms: `contact`, `sauna-enquiry`, `kits-interest`, `collective-updates` (shortcode `form`).

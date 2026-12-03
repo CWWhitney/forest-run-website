@@ -1,0 +1,10 @@
+{{- /* Click-to-load YouTube (privacy mode) or Vimeo. Params: id, provider (youtube|vimeo), title, poster (under assets/images). */ -}}
+{{- $p := .Get "provider" | default "youtube" -}}
+{{- $url := cond (eq $p "vimeo") (printf "https://player.vimeo.com/video/%s?autoplay=1" (.Get "id")) (printf "https://www.youtube-nocookie.com/embed/%s?autoplay=1&rel=0" (.Get "id")) -}}
+<figure class="fr-video">
+  <button type="button" class="fr-video-play" data-embed="{{ $url }}" data-title="{{ .Get "title" }}" aria-label="Play video: {{ .Get "title" }}">
+    {{- with .Get "poster" }}{{ partial "fr-img.html" (dict "src" . "alt" "") }}{{ end -}}
+    <span class="fr-play-icon" aria-hidden="true">&#9654;</span>
+  </button>
+  {{- with .Get "title" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

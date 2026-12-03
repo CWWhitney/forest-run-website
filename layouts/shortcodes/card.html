@@ -1,0 +1,4 @@
+<a class="fr-card" href="{{ .Get "href" }}">
+  {{ partial "fr-img.html" (dict "src" (.Get "img") "alt" "" "sizes" "(min-width: 900px) 280px, 100vw") }}
+  <div class="fr-card-body"><h3>{{ .Get "title" }}</h3><p>{{ .Inner | markdownify }}</p><span class="more">{{ .Get "more" | default "Read more" }} &rarr;</span></div>
+</a>

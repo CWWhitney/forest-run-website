@@ -1,0 +1,4 @@
+{{- /* URL of the lightbox version: webp, never upscaled beyond the source. */ -}}
+{{- $res := resources.Get (printf "images/%s" .) -}}
+{{- $w := cond (gt $res.Width 1600) 1600 $res.Width -}}
+{{- return ($res.Resize (printf "%dx webp q80" $w)).RelPermalink -}}

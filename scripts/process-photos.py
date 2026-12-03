@@ -6,7 +6,7 @@ Usage:
 
 Without a selection file, process all supported images in source_dir. A selection
 CSV has columns `source` and `output` and processes only those named files. The
-output collection is static/images/<collection>/. Originals stay outside the repo.
+output collection is assets/images/<collection>/. Originals stay outside the repo.
 """
 import csv, hashlib, re, subprocess, sys, tempfile
 from pathlib import Path
@@ -16,7 +16,7 @@ MAX_PX, QUALITY = 1400, 75
 if len(sys.argv) not in {3, 4}:
     raise SystemExit(__doc__)
 src, collection = Path(sys.argv[1]), sys.argv[2]
-out = Path(__file__).resolve().parent.parent / "static" / "images" / collection
+out = Path(__file__).resolve().parent.parent / "assets" / "images" / collection
 out.mkdir(parents=True, exist_ok=True)
 if len(sys.argv) == 4:
     with Path(sys.argv[3]).open(newline="", encoding="utf-8") as stream:

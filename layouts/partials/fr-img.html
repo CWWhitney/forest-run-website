@@ -1,0 +1,11 @@
+{{- /* Responsive, lazy image. Context: dict "src" (under assets/images) "alt" "class" "sizes" "eager" */ -}}
+{{- $res := resources.Get (printf "images/%s" .src) -}}
+{{- if not $res }}{{ errorf "fr-img: missing assets/images/%s" .src }}{{ end -}}
+{{- $sizes := .sizes | default "(min-width: 900px) 800px, 100vw" -}}
+{{- $full := $res.Resize (printf "%dx webp q75" (cond (gt $res.Width 1200) 1200 $res.Width)) -}}
+{{- $set := slice -}}
+{{- range slice 480 800 -}}
+  {{- if lt . $res.Width }}{{ $r := $res.Resize (printf "%dx webp q75" .) }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) }}{{ end -}}
+{{- end -}}
+{{- $set = $set | append (printf "%s %dw" $full.RelPermalink $full.Width) -}}
+<img src="{{ $full.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ $sizes }}" width="{{ $full.Width }}" height="{{ $full.Height }}" alt="{{ .alt }}"{{ if .class }} class="{{ .class }}"{{ end }} {{ if .eager }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} decoding="async">

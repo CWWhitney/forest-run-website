@@ -11,7 +11,8 @@ theme = "beautifulhugo"
       unsafe = true
 
 [Params]
-  description = "A wood-fired sauna and an icosahedron house in Camden, Maine, opening January 2027."
+  description = "An icosahedron house, a wood-fired sauna to rent, and the Forest Run Collective, in Camden, Maine."
+  showTodo = false
   homeTitle = "Forest Run"
   since = 2019
   email = "cory@forestrun.org"
@@ -21,7 +22,7 @@ theme = "beautifulhugo"
   logo = "images/Logo_circle_white.png"
   favicon = "images/Logo_Circle_Black.png"
   banner = "images/Logo_Banner.png"
-  subtitle = "Camden, Maine · Trails · Sauna · House"
+  subtitle = "Camden, Maine · Build · Sauna · Collective"
   mainSections = []
   socialShare = false
   readingTime = true
@@ -37,18 +38,18 @@ theme = "beautifulhugo"
 
 [menu]
   [[menu.main]]
-    name = "House and Sauna"
-    url = "/house-sauna/"
+    name = "The Build"
+    url = "/build/"
+    weight = 1
+  [[menu.main]]
+    name = "Sauna"
+    url = "/sauna/"
+    weight = 2
+  [[menu.main]]
+    name = "Collective"
+    url = "/collective/"
     weight = 3
-  [[menu.main]]
-    name = "Visit"
-    url = "/bookings/"
-    weight = 5
-  [[menu.main]]
-    name = "Journal"
-    url = "/build-journal/"
-    weight = 4
   [[menu.main]]
     name = "Contact"
     url = "/contact/"
-    weight = 7
+    weight = 4

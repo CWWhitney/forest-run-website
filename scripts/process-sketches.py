@@ -3,7 +3,7 @@
 
 Usage: python3 -I scripts/process-sketches.py <source> <collection>
 <source> is a folder of images/PDFs or a single PDF (PDF pages are rendered with
-pdftoppm and named <pdfname>-<page>). Output: static/images/<collection>/.
+pdftoppm and named <pdfname>-<page>). Output: assets/images/<collection>/.
 Divides out uneven paper lighting, then stretches levels so pencil is dark on
 white. No EXIF is kept. Per-file settings are in the dicts below.
 """
@@ -30,7 +30,7 @@ ROTATE = {  # stem -> degrees counter-clockwise
 }
 
 src, collection = Path(sys.argv[1]), sys.argv[2]
-out = Path(__file__).resolve().parent.parent / "static" / "images" / collection
+out = Path(__file__).resolve().parent.parent / "assets" / "images" / collection
 out.mkdir(parents=True, exist_ok=True)
 
 def clean(im, stem):

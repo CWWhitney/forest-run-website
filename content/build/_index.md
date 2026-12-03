@@ -1,0 +1,64 @@
+---
+title: "The Build"
+description: "An icosahedron house in Camden, Maine, designed by architect-builder Joel Whitney: how it goes together, the drawings, the photos, and the forthcoming book."
+layout: single
+aliases: ["/house-sauna/"]
+draft: false
+---
+
+<ul class="subnav"><li><a href="/build/journal/">Journal</a></li><li><a href="/build/drawings/">Drawings</a></li><li><a href="/build/photos/">Photographs</a></li></ul>
+
+## An icosahedron you can live in
+
+An icosahedron has twenty identical triangular faces. Dome builders call this the one-V, or 1V, form: the V stands for frequency, and one means the faces are not subdivided. At Forest Run each face is a 14-foot triangle, joined at twelve points.
+
+{{< img src="house/house-frame-exterior.jpg" alt="The timber frame of the house among trees" caption="The frame, going up among the trees." >}}
+
+## Joel's design
+
+The design is Joel Whitney's. He is an architect and builder, and he has been drawing and planning these buildings since Cory was a child. He leads the work on site. {{< todo >}}a few sentences on Joel's background and why this shape.{{< /todo >}}
+
+{{< gallery dir="drawings" class="contain" >}}
+house-triangles.jpg | Pencil sketch of the house triangles with dimensions | The 14-foot triangles
+icosahedron-geometry.jpg | Pencil sketch of the geometry of an icosahedron | Pentagons and angles
+house-wall-section.jpg | Pencil sketch of the wall section with insulation | Wall section
+{{< /gallery >}}
+
+[All the drawings](/build/drawings/)
+
+## How it goes together
+
+The structure is a set of identical triangular panels meeting at hubs, closed with roofing and cladding. The full step-by-step is in Joel's book. {{< todo >}}4-6 short steps, e.g. foundation, hubs, panels, frame, weatherproofing, interior.{{< /todo >}}
+
+## Where it stands
+
+<ul class="timeline">
+<li><strong>2019</strong>Cory buys the land on Emery Way.</li>
+<li><strong>2022</strong>Building permit granted.</li>
+<li><strong>2024</strong>Construction begins, sauna first.</li>
+<li><strong>2026</strong>Sauna finished. House frame, roof and exterior built.</li>
+<li><strong>Winter 2026-27</strong>Interior and landscaping.</li>
+</ul>
+
+{{< gallery dir="build" >}}
+IMG_7898.jpg | The house wrapped in plywood, with Joel and Cory beside it | Joel and Cory with the house
+IMG_7821.jpg | Looking up at the roof frame from inside the house, Joel standing on the loft | Inside the frame
+IMG_8449.jpg | The house from below, with ladder and weatherproof wrap | Weatherproofing
+IMG_2857.jpg | Joel on a ladder fixing wrap to the house | Joel at work
+{{< /gallery >}}
+
+[More photographs](/build/photos/)
+
+## Build your own
+
+Joel could imagine offering kits for people who want to build these houses: the hubs, the parts and the plans. This is an idea, not a product yet. {{< todo >}}confirm wording and whether to keep it as an interest list.{{< /todo >}}
+
+{{< form name="kits-interest" button="Tell me when kits exist" >}}
+<div class="form-group"><label for="kits-message">What would you like to build? (optional)</label><textarea name="message" id="kits-message" rows="4"></textarea></div>
+{{< /form >}}
+
+## The book
+
+Joel is writing a book that lays out the whole procedure, from drawing to hubs to every build step. It is not published yet and we are looking for a publisher. {{< todo >}}working title and status line.{{< /todo >}}
+
+Publishers and early readers: [write to us](/contact/).

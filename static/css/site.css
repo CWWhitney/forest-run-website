@@ -1,0 +1,129 @@
+/* Forest Run site styles (loaded after the theme). */
+/* Keep the circular Forest Run mark centered in the header. */
+.navbar-custom .avatar-container .avatar-img-border {
+  background: #333 !important;
+  border: none !important;
+  box-shadow: none !important;
+  width: 115px !important;
+  height: 115px !important;
+  min-width: 115px !important;
+  min-height: 115px !important;
+  max-width: 115px !important;
+  max-height: 115px !important;
+  border-radius: 50% !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  aspect-ratio: 1 / 1 !important;
+}
+
+.navbar-custom .avatar-container .avatar-img {
+  width: 115px !important;
+  height: 115px !important;
+  min-width: 115px !important;
+  min-height: 115px !important;
+  max-width: 115px !important;
+  max-height: 115px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  transform: scale(1.3) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  aspect-ratio: 1 / 1 !important;
+}
+
+.navbar-custom .avatar-container {
+  text-align: center !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+@media (max-width: 768px) {
+  .navbar-custom .avatar-container .avatar-img-border {
+    width: 75px !important;
+    height: 75px !important;
+    min-width: 75px !important;
+    min-height: 75px !important;
+    max-width: 75px !important;
+    max-height: 75px !important;
+  }
+  .navbar-custom .avatar-container .avatar-img {
+    width: 75px !important;
+    height: 75px !important;
+    min-width: 75px !important;
+    min-height: 75px !important;
+    max-width: 75px !important;
+    max-height: 75px !important;
+    transform: scale(1.3) !important;
+  }
+}
+
+/* Readable contrast (WCAG AA 4.5:1) */
+.navbar-custom .nav a, .navbar-custom .navbar-brand { color: #f0f0f0 !important; }
+footer .copyright, footer .theme-by, footer .credits { color: #d0d0d0 !important; }
+footer a { color: #e0e0e0 !important; }
+article a, .post-content a { color: #1f5f99; }
+@media (prefers-color-scheme: dark) { article a, .post-content a { color: #9fd2ff; } }
+.fr-card .more, .fr-card h3 { text-decoration: none; }
+
+/* Contact form: labels above fields, full width */
+.contact-form label { display: block; margin-bottom: .25rem; }
+.contact-form input, .contact-form select, .contact-form textarea { width: 100%; max-width: 34rem; }
+.contact-form .form-group { margin-bottom: 1rem; }
+
+/* Phone: keep the logo clear of the page heading */
+@media (max-width: 767px) {
+  .intro-header .page-heading, .intro-header .post-heading, .intro-header .site-heading { padding-top: 70px !important; }
+}
+
+/* ---- Layout ---- */
+:root { --fr-green: #2d5016; --fr-paper: #f7f6f1; --fr-line: #e2e0d6; --fr-card: #fff; --fr-text: #333; --fr-muted: #555; }
+@media (prefers-color-scheme: dark) {
+  :root { --fr-green: #a9d18a; --fr-paper: #2b2b2b; --fr-line: #4a4a4a; --fr-card: #262626; --fr-text: #e6e6e6; --fr-muted: #bbb; }
+}
+.post-content, article { font-size: 1.05rem; line-height: 1.7; }
+.post-content h2 { margin-top: 2.2rem; color: var(--fr-green); }
+.post-content h3 { margin-top: 1.6rem; }
+
+.lead-in { font-size: 1.25rem; line-height: 1.6; color: var(--fr-text); }
+.note { background: var(--fr-paper); border-left: 4px solid var(--fr-green); padding: .8rem 1rem; margin: 1.5rem 0; border-radius: 3px; }
+.tbc { background: #fff6d6; color: #222; padding: 0 .3em; border-radius: 2px; }
+
+.fr-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2.5rem; }
+.fr-card { display: flex; flex-direction: column; background: var(--fr-card); border: 1px solid var(--fr-line); border-radius: 6px; overflow: hidden; color: inherit !important; text-decoration: none !important; box-shadow: 0 1px 3px rgba(0,0,0,.06); transition: box-shadow .15s, transform .15s; }
+.fr-card:hover, .fr-card:focus { box-shadow: 0 6px 16px rgba(0,0,0,.14); transform: translateY(-2px); }
+.fr-card img { width: 100%; height: 180px; object-fit: cover; display: block; }
+.fr-card .fr-card-body { padding: 1rem 1.1rem 1.2rem; }
+.fr-card h3 { margin: 0 0 .4rem; color: var(--fr-green); font-size: 1.35rem; }
+.fr-card p { margin: 0; color: var(--fr-text); font-size: .98rem; }
+.fr-card .more { display: inline-block; margin-top: .6rem; color: var(--fr-green); font-weight: 600; }
+
+.fr-fig { margin: 1.5rem 0; }
+.fr-fig img, .fr-gallery img { display: block; width: 100%; height: auto; border-radius: 4px; }
+figcaption { font-size: .9rem; color: var(--fr-muted); margin-top: .35rem; }
+.fr-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: .75rem; margin: 1.25rem 0 2rem; }
+.fr-gallery figure { margin: 0; }
+.fr-gallery img { aspect-ratio: 4 / 3; object-fit: cover; height: auto; }
+.fr-gallery.contain img { object-fit: contain; background: #222; }
+.fr-zoom { display: block; cursor: zoom-in; }
+
+.fr-video { margin: 1.5rem 0; }
+.fr-video-play, .fr-video iframe { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; background: #222; border-radius: 4px; overflow: hidden; cursor: pointer; }
+.fr-video-play img { width: 100%; height: 100%; object-fit: cover; }
+.fr-play-icon { position: absolute; inset: 0; margin: auto; width: 4.5rem; height: 4.5rem; line-height: 4.5rem; text-align: center; font-size: 1.8rem; color: #fff; background: rgba(0,0,0,.6); border-radius: 50%; }
+
+.fr-lightbox { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 96vh; }
+.fr-lightbox::backdrop { background: rgba(0,0,0,.88); }
+.fr-lightbox img { display: block; max-width: 96vw; max-height: 92vh; margin: auto; }
+
+.timeline { list-style: none; padding: 0; margin: 1.5rem 0; border-left: 3px solid var(--fr-line); }
+.timeline li { padding: 0 0 1.2rem 1.2rem; position: relative; }
+.timeline li::before { content: ""; position: absolute; left: -9px; top: .45rem; width: 15px; height: 15px; border-radius: 50%; background: var(--fr-green); }
+.timeline strong { display: block; color: var(--fr-green); }
+
+.facts { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; }
+.facts th, .facts td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--fr-line); vertical-align: top; }
+.facts th { width: 30%; color: var(--fr-green); font-weight: 600; }
+
+.subnav { margin: 0 0 1.5rem; padding: 0; list-style: none; display: flex; gap: .4rem 1.2rem; flex-wrap: wrap; font-size: .95rem; }

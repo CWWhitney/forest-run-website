@@ -1,14 +1,11 @@
-{{- $dir := .Get "dir" | default "images/build" -}}
-{{- $alt := .Get "alt" | default "Construction progress photo" -}}
-<div class="photo-gallery{{ if eq (.Get "fit") "contain" }} contain{{ end }}">
-{{- range readDir (printf "static/%s" $dir) -}}
-  {{- if findRE `(?i)\.(jpe?g|png|webp)$` .Name }}
-  <a href="/{{ $dir }}/{{ .Name }}"><img src="/{{ $dir }}/{{ .Name }}" alt="{{ $alt }}" loading="lazy"></a>
-  {{- end }}
+{{- /* One photo per line: file | alt text | optional caption. Files live in assets/images/<dir>. Add class="contain" for drawings. */ -}}
+{{- $dir := .Get "dir" -}}
+<div class="fr-gallery{{ with .Get "class" }} {{ . }}{{ end }}">
+{{- range split (trim .Inner "\n ") "\n" -}}
+  {{- $p := split . "|" -}}
+  {{- $src := printf "%s/%s" $dir (trim (index $p 0) " ") -}}
+  {{- $alt := trim (index $p 1) " " -}}
+  {{- $cap := "" }}{{ if gt (len $p) 2 }}{{ $cap = trim (index $p 2) " " }}{{ end }}
+  <figure><a href="{{ partial "fr-big.html" $src }}" class="fr-zoom">{{ partial "fr-img.html" (dict "src" $src "alt" $alt "sizes" "(min-width: 900px) 280px, 50vw") }}</a>{{ with $cap }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
 {{- end }}
 </div>
-<style>
-.photo-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.5rem;margin:1rem 0}
-.photo-gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;display:block}
-.photo-gallery.contain img{object-fit:contain;background:#fff;border:1px solid #ddd}
-</style>

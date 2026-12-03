@@ -1,7 +1,7 @@
 {
   "name": "forest-run-website",
   "version": "1.0.0",
-  "description": "Forest Run Collective website - Hugo static site with bookings and payments",
+  "description": "Forest Run Collective website - Hugo static site: icosahedron build, sauna enquiries, collective",
   "scripts": {
     "build": "hugo --gc --minify",
     "dev": "hugo server",
@@ -9,10 +9,11 @@
   },
   "keywords": [
     "running",
-    "wellness",
+    "icosahedron",
     "sauna",
     "trails",
-    "maine"
+    "maine",
+    "collective"
   ],
   "author": "Forest Run Collective",
   "license": "MIT"

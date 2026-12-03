@@ -6,14 +6,9 @@ draft: false
 
 Forest Run Collective LLC, Emery Way, Camden, Maine 04843.
 
-Use the form or write to {{< param email >}}.
+Use the form or write to {{< param email >}}. For the sauna, {{< param bookings_email >}}.
 
-<div class="contact-form">
-<form name="contact" method="POST" netlify>
-  <div class="form-group"><label for="name">Name</label><input type="text" name="name" id="name" required></div>
-  <div class="form-group"><label for="email">Email</label><input type="email" name="email" id="email" required></div>
-  <div class="form-group"><label for="subject">Subject</label><select name="subject" id="subject" required><option value="">Choose one</option><option value="visit">Visit or sauna</option><option value="project">Project question</option><option value="other">Other</option></select></div>
-  <div class="form-group"><label for="message">Message</label><textarea name="message" id="message" rows="6" required></textarea></div>
-  <button type="submit" class="btn btn-primary">Send message</button>
-</form>
-</div>
+{{< form name="contact" button="Send message" >}}
+<div class="form-group"><label for="contact-subject">Subject</label><select name="subject" id="contact-subject" required><option value="">Choose one</option><option value="sauna">Sauna enquiry</option><option value="build">The build or kits</option><option value="book">The book or publishing</option><option value="collective">Collective or NGO</option><option value="other">Other</option></select></div>
+<div class="form-group"><label for="contact-message">Message</label><textarea name="message" id="contact-message" rows="6" required></textarea></div>
+{{< /form >}}

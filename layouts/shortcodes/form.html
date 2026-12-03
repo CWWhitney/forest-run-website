@@ -1,0 +1,11 @@
+{{- /* Netlify form. Params: name, button, and Inner = extra fields HTML. */ -}}
+<div class="contact-form">
+<form name="{{ .Get "name" }}" method="POST" action="/success/" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="{{ .Get "name" }}">
+  <p class="hidden" hidden><label>Leave empty <input name="bot-field"></label></p>
+  <div class="form-group"><label for="{{ .Get "name" }}-name">Name</label><input type="text" name="name" id="{{ .Get "name" }}-name" required></div>
+  <div class="form-group"><label for="{{ .Get "name" }}-email">Email</label><input type="email" name="email" id="{{ .Get "name" }}-email" required></div>
+  {{ .Inner | safeHTML }}
+  <button type="submit" class="btn btn-primary">{{ .Get "button" | default "Send" }}</button>
+</form>
+</div>
