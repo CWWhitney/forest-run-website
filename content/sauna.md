@@ -1,6 +1,6 @@
 ---
 title: "Sauna"
-description: "A wood-fired sauna in Camden, Maine, to rent by the day from January 2027. Send an enquiry with your dates and group size."
+description: "A wood-fired sauna at Forest Run in Camden, Maine. Get in touch if you would like to use it."
 aliases: ["/bookings/"]
 draft: false
 ---
@@ -14,9 +14,9 @@ draft: false
 <table class="facts">
 <tr><th>Capacity</th><td>Up to six people</td></tr>
 <tr><th>Heat</th><td>Wood-fired stove</td></tr>
-<tr><th>Opens</th><td>January 2027. Until then, visits are by arrangement.</td></tr>
-<tr><th>Day rate</th><td>$300 per day. It covers wood, cleaning and upkeep, and we aim to keep it fair.</td></tr>
-<tr><th>Where</th><td>Hosmer Pond, by the Snow Bowl, in Camden, Maine. {{< todo >}}directions and parking; exact address to share on booking{{< /todo >}}</td></tr>
+<tr><th>Use</th><td>Available from January 2027. Until then, by arrangement.</td></tr>
+<tr><th>Rates</th><td>Contact us for rates.</td></tr>
+<tr><th>Where</th><td>Hosmer Pond, by the Snow Bowl, in Camden, Maine. {{< todo >}}directions and parking; exact address shared when we reply{{< /todo >}}</td></tr>
 <tr><th>Bring</th><td>{{< todo >}}towels, swimsuit, water, what to wear{{< /todo >}} Towels and water, to begin with.</td></tr>
 </table>
 
@@ -27,11 +27,11 @@ IMG_7956.jpg | The lit sauna stove | The stove, lit
 IMG_8110.jpg | The sauna at dusk under a cloudy winter sky | Winter evening
 {{< /gallery >}}
 
-## Ask to book
+## Get in touch
 
-We reply by email, usually within {{< todo >}}response time{{< /todo >}} a few days, to confirm dates and details. There is no online payment yet.
+If you would like to use the sauna, tell us when and how many of you. We reply by email, usually within {{< todo >}}response time{{< /todo >}} a few days.
 
-{{< form name="sauna-enquiry" button="Send enquiry" >}}
+{{< form name="sauna-enquiry" button="Get in touch" >}}
 <div class="form-group"><label for="sauna-date">Preferred date(s)</label><input type="text" name="dates" id="sauna-date" required></div>
 <div class="form-group"><label for="sauna-group">Group size</label><input type="number" name="group_size" id="sauna-group" min="1" max="6" required></div>
 <div class="form-group"><label for="sauna-message">Anything we should know?</label><textarea name="message" id="sauna-message" rows="4"></textarea></div>

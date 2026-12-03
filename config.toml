@@ -11,9 +11,8 @@ theme = "beautifulhugo"
       unsafe = true
 
 [Params]
-  description = "An icosahedron house, a wood-fired sauna to rent, and the Forest Run Collective, in Camden, Maine."
+  description = "An icosahedron house, a wood-fired sauna, and a non-profit for fitness and wellness, in Camden, Maine."
   showTodo = false
-  disclaimerText = "Forest Run is organized as a public benefit corporation in North Dakota (charter no. 202500160ND) for the purpose of fitness and wellness."
   homeTitle = "Forest Run"
   since = 2019
   email = "cory@forestrun.org"
@@ -23,7 +22,7 @@ theme = "beautifulhugo"
   logo = "images/Logo_circle_white.png"
   favicon = "images/Logo_Circle_Black.png"
   banner = "images/Logo_Banner.png"
-  subtitle = "Camden, Maine · Build · Sauna · Collective"
+  subtitle = "Camden, Maine · Fitness · Build · Sauna"
   mainSections = []
   socialShare = false
   readingTime = true
@@ -32,7 +31,7 @@ theme = "beautifulhugo"
   comments = false
 
 [Params.author]
-  name = "Forest Run Collective LLC"
+  name = "Forest Run"
 
 [outputs]
   home = ["HTML"]
@@ -41,15 +40,15 @@ theme = "beautifulhugo"
   [[menu.main]]
     name = "The Build"
     url = "/build/"
-    weight = 1
+    weight = 2
   [[menu.main]]
     name = "Sauna"
     url = "/sauna/"
-    weight = 2
-  [[menu.main]]
-    name = "Collective"
-    url = "/collective/"
     weight = 3
+  [[menu.main]]
+    name = "Our Work"
+    url = "/forest-run/"
+    weight = 1
   [[menu.main]]
     name = "Contact"
     url = "/contact/"

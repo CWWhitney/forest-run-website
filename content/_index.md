@@ -1,6 +1,6 @@
 ---
 title: "Forest Run"
-description: "Forest Run in Camden, Maine: an icosahedron house built by hand, a wood-fired sauna to rent, and the beginnings of the Forest Run Collective."
+description: "Forest Run in Camden, Maine: an icosahedron house built by hand, a wood-fired sauna, and a non-profit for fitness and wellness."
 draft: false
 ---
 
@@ -10,16 +10,16 @@ draft: false
 
 <div class="fr-cards">
 
+{{< card href="/forest-run/" img="tree_runner.jpg" title="Forest Run" more="What we do" >}}
+A non-profit for fitness and wellness: free training, running and learning in the woods.
+{{< /card >}}
+
 {{< card href="/build/" img="house/house-and-sauna-in-woods.jpg" title="The Build" more="See the build" >}}
 Icosahedron houses, Joel's design, the drawings, the photos, and the book that is on its way.
 {{< /card >}}
 
-{{< card href="/sauna/" img="sauna/sauna-interior.jpg" title="The Sauna" more="Sauna and enquiries" >}}
-A wood-fired sauna for up to six, available by the day from January 2027.
-{{< /card >}}
-
-{{< card href="/collective/" img="tree_runner.jpg" title="The Collective" more="What is coming" >}}
-Forest Run Collective and Forest Run NGO: trails, running and community, in preparation.
+{{< card href="/sauna/" img="sauna/sauna-interior.jpg" title="The Sauna" more="Get in touch" >}}
+A wood-fired sauna for up to six, there to be used. Get in touch if you would like to.
 {{< /card >}}
 
 </div>

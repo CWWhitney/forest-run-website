@@ -49,13 +49,9 @@ IMG_2857.jpg | Joel on a ladder fixing wrap to the house | Joel at work
 
 [More photographs](/build/photos/)
 
-## Build your own
+## Building your own
 
-Joel could imagine offering kits for people who want to build these houses: the hubs, the parts and the plans. This is an idea, not a product yet. {{< todo >}}confirm wording and whether to keep it as an interest list.{{< /todo >}}
-
-{{< form name="kits-interest" button="Tell me when kits exist" >}}
-<div class="form-group"><label for="kits-message">What would you like to build? (optional)</label><textarea name="message" id="kits-message" rows="4"></textarea></div>
-{{< /form >}}
+Joel could imagine sharing the plans and parts so that others can build these houses too. It is an idea for now. If you are curious, [get in touch](/contact/). {{< todo >}}confirm wording{{< /todo >}}
 
 ## The book
 
