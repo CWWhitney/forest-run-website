@@ -77,6 +77,12 @@ article a, .post-content a { color: #1f5f99; }
   .intro-header .page-heading, .intro-header .post-heading, .intro-header .site-heading { padding-top: 70px !important; }
 }
 
+/* Bootstrap sets html to 10px, which made every rem value here tiny. Make 1rem a real reading size. */
+html { font-size: 18px; }
+@media (max-width: 767px) { html { font-size: 16px; } }
+.post-content h2, article h2 { font-size: 1.9rem; }
+.post-content h3, article h3 { font-size: 1.45rem; }
+
 /* ---- Layout ---- */
 :root { --fr-green: #2d5016; --fr-paper: #f7f6f1; --fr-line: #e2e0d6; --fr-card: #fff; --fr-text: #333; --fr-muted: #555; }
 @media (prefers-color-scheme: dark) {
@@ -84,13 +90,13 @@ article a, .post-content a { color: #1f5f99; }
 }
 .post-content, article, .post-content p, .post-content li, .post-content td, .post-content th { font-size: 1.125rem; line-height: 1.75; }
 .post-content label, .post-content input, .post-content select, .post-content textarea, .post-content button { font-size: 1.05rem; }
-.navbar-custom .nav a, .navbar-custom .navbar-brand { font-size: 1.1rem; }
+.navbar-custom .nav li a, .navbar-custom .navbar-brand { font-size: 1rem !important; }
 footer, footer .copyright, footer .theme-by, footer .credits, footer p { font-size: 1rem; }
 .post-meta, .post-subheading, .intro-header .page-subheading { font-size: 1.05rem; }
 .post-content h2 { margin-top: 2.2rem; color: var(--fr-green); }
 .post-content h3 { margin-top: 1.6rem; }
 
-.lead-in { font-size: 1.4rem; line-height: 1.6; color: var(--fr-text); }
+.lead-in { font-size: 1.3rem; line-height: 1.6; color: var(--fr-text); }
 .note { background: var(--fr-paper); border-left: 4px solid var(--fr-green); padding: .8rem 1rem; margin: 1.5rem 0; border-radius: 3px; }
 .tbc { background: #fff6d6; color: #222; padding: 0 .3em; border-radius: 2px; }
 

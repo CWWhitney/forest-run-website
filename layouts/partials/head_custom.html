@@ -1,2 +1,3 @@
-<link rel="stylesheet" href="/css/site.css">
+{{- $css := resources.Get "css/site.css" | resources.Minify | resources.Fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 <script src="/js/site.js" defer></script>
