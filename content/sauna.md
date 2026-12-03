@@ -7,12 +7,19 @@ draft: false
 
 <p class="lead-in">A small wood-fired sauna in the woods beside the Camden Snow Bowl. Come with friends, warm up, cool off in the cold air, and take your time.</p>
 
+## The building
+
+The sauna is a smaller one-V (1V) icosahedron with 8-foot edges: the same twenty-triangle shape as the house, at a smaller size. It was our first attempt at building an icosahedron, and it worked out great. We built it first, it is finished, and what we learned went straight into the house. {{< todo >}}anything else to say about the build{{< /todo >}}
+
+[See how it relates to the larger design on The Build page](/build/).
+
 {{< img src="sauna/sauna-interior.jpg" alt="Wood-lined sauna interior with benches and a wood stove" caption="Inside the sauna." eager="true" >}}
 
 ## Details
 
 <table class="facts">
 <tr><th>Capacity</th><td>Up to six people</td></tr>
+<tr><th>Shape</th><td>1V icosahedron, 8-foot edges</td></tr>
 <tr><th>Heat</th><td>Wood-fired stove</td></tr>
 <tr><th>Use</th><td>Available from January 2027. Until then, by arrangement.</td></tr>
 <tr><th>Rates</th><td>Contact us for rates.</td></tr>
