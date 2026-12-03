@@ -23,7 +23,7 @@ The sauna is a smaller one-V (1V) icosahedron with 8-foot edges: the same twenty
 <tr><th>Heat</th><td>Wood-fired stove</td></tr>
 <tr><th>Use</th><td>Available from January 2027. Until then, by arrangement.</td></tr>
 <tr><th>Rates</th><td>Contact us for rates.</td></tr>
-<tr><th>Where</th><td>Hosmer Pond, by the Snow Bowl, in Camden, Maine. {{< todo >}}directions and parking; exact address shared when we reply{{< /todo >}}</td></tr>
+<tr><th>Where</th><td>Emery Way, beside the Camden Snow Bowl, in Camden, Maine. {{< todo >}}directions and parking; exact address shared when we reply{{< /todo >}}</td></tr>
 <tr><th>Bring</th><td>{{< todo >}}towels, swimsuit, water, what to wear{{< /todo >}} Towels and water, to begin with.</td></tr>
 </table>
 
