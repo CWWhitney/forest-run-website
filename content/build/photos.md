@@ -73,7 +73,7 @@ house-wrapped-meadow.jpg | The wrapped house in a meadow with a person beside it
 house-wrapped-door.jpg | The wrapped house with a person in the doorway | The doorway
 house-plywood-clad.jpg | The house clad in plywood among trees | Clad in plywood
 shingling-with-nailer.jpg | Joel shingling with a nailer | Shingling
-tiled-room.jpg | A small room tiled in dark green | Tiling
+tiled-room.jpg | The house bathroom tiled in dark green | The bathroom
 joel-on-site.jpg | Joel on site | Joel
 {{< /gallery >}}
 

@@ -9,7 +9,7 @@ draft: false
 <li><strong>2019</strong>Cory buys the land on Emery Way.</li>
 <li><strong>2022</strong>The building permit is granted.</li>
 <li><strong>2024</strong>Construction begins, with the sauna first.</li>
-<li><strong>2026</strong>The sauna is finished. The house frame, roof and exterior are built.</li>
+<li><strong>2025</strong>The sauna is finished. The house frame, roof and exterior are built.</li>
 </ul>
 
 {{< img src="house/house-roofing-progress.jpg" alt="Roof work on the house" caption="Roof work on the house." >}}

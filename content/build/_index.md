@@ -38,7 +38,7 @@ Everything starts from the twenty triangles. Identical triangular panels are mad
 <li><strong>2019</strong>Cory buys the land on Emery Way.</li>
 <li><strong>2022</strong>Building permit granted.</li>
 <li><strong>2024</strong>Construction begins, sauna first.</li>
-<li><strong>2026</strong>Sauna finished. House frame, roof and exterior built.</li>
+<li><strong>2025</strong>Sauna finished. House frame, roof and exterior built.</li>
 <li><strong>Winter 2026-27</strong>Interior and landscaping.</li>
 </ul>
 
