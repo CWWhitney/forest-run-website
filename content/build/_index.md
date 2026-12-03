@@ -10,7 +10,7 @@ draft: false
 
 ## An icosahedron you can live in
 
-An icosahedron has twenty identical triangular faces. Dome builders call this the one-V, or 1V, form: the V stands for frequency, and one means the faces are not subdivided. At Forest Run each face is a 14-foot triangle, joined at twelve points.
+An icosahedron has twenty identical triangular faces. Dome builders call this the one-V, or 1V, form: the V stands for frequency, and one means the faces are not subdivided. At Forest Run each face is a 14-foot triangle. The twelve corners of the shape are each a hub: a pentagon, with five timbers tying into it.
 
 {{< img src="house/house-frame-exterior.jpg" alt="The timber frame of the house among trees" caption="The frame, going up among the trees." >}}
 
@@ -30,7 +30,7 @@ house-wall-section.jpg | Pencil sketch of the wall section with insulation | Wal
 
 ## How it goes together
 
-Everything starts from the twenty triangles. Identical triangular panels are made to a single pattern and joined at hubs, where the corners of several triangles meet. As the triangles are connected they close into the icosahedron shape, which is then roofed and clad. Each stage is drawn out in Joel's forthcoming book, which sets out the complete procedure.
+Everything starts from the twenty triangles. Identical triangular panels are made to a single pattern and joined at hubs. Each hub is a pentagon, and five timbers tie into it. As the triangles are connected they close into the icosahedron shape, which is then roofed and clad. Each stage is drawn out in Joel's forthcoming book, which sets out the complete procedure.
 
 ## Where it stands
 
