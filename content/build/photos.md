@@ -49,30 +49,104 @@ hub-in-hand.jpg | A wooden hub held in a hand | A hub
 hub-and-plan.jpg | A wooden hub on top of a pencil plan | A hub and its plan
 {{< /gallery >}}
 
-## Step by step
+## Building the house, stage by stage
+
+### Frame
 
 {{< gallery dir="story" >}}
 foundation-plumbing.jpg | Plumbing pipes set inside the foundation forms | The foundation
-early-frame.jpg | An early timber frame with a person working on the left | An early frame
-early-cutting-boards.jpg | Cutting boards at a miter saw on site | Cutting boards
-early-saw-bench.jpg | Two people at a miter saw bench | At the saw
-early-gable.jpg | A boarded gable with its frame above, a person standing in front | A gable, boarded
-sunrise-on-site.jpg | Two people standing in low winter sun | Sunrise on site
-early-cladding.jpg | Cladding going on a wooden icosahedron-shaped building, a person on a ladder | Cladding
-early-wrapped-dusk.jpg | A building wrapped in white membrane at dusk with ladders | Wrapped at dusk
-house-frame-open-sky.jpg | The roof frame seen from below against the sky | The frame, open to the sky
+frame-woods.jpg | The house frame standing in the woods | The frame
+frame-snow.jpg | The house frame standing in snow | The frame in snow
+frame-standing.jpg | The icosahedron frame with a person beside it | The frame
+frame-cutting-benches.jpg | Two people cutting timber at benches in front of the frame | Cutting timber
+frame-sky-roof.jpg | Looking up through the roof frame | Looking up
+house-frame-open-sky.jpg | The roof frame seen from below against the sky | Open to the sky
 house-frame-sky-bright.jpg | The frame seen from below against a bright sky | Frame and sky
+house-roof-from-below.jpg | The full roof framing seen from below | The roof, from below
 house-frame-joint.jpg | Joel fitting a joint in the roof frame | A joint in the frame
-house-inside-frame.jpg | Two people working with a miter saw inside the frame | Inside the frame
 house-miter-saw.jpg | Joel cutting a piece on a miter saw | At the saw
+house-inside-frame.jpg | Two people working with a miter saw inside the frame | Inside the frame
+frame-inside-wide.jpg | A person standing inside the roof framing | Inside the frame
 house-interior-framing.jpg | Two people talking among interior framing | Interior framing
 house-drawing-on-framing.jpg | A pencil drawing resting on framing timber | The drawings on site
-house-roof-from-below.jpg | The full roof framing seen from below | The roof, from below
-house-propped-frame.jpg | The wrapped house propped with timbers in a meadow | Propped
-house-wrapped-meadow.jpg | The wrapped house in a meadow with a person beside it | Wrapped
-house-wrapped-door.jpg | The wrapped house with a person in the doorway | The doorway
+{{< /gallery >}}
+
+### Rough-sawn inch board cladding
+
+{{< gallery dir="story" >}}
+early-saw-bench.jpg | Two people at a miter saw bench | At the saw
+early-cutting-boards.jpg | Cutting boards at a miter saw on site | Cutting boards
+board-saw-bench.jpg | A person cutting boards at a miter saw | Cutting boards
+board-sunrise-saw.jpg | A person at the saw in low sun | Early light
+board-long-plank.jpg | A person working beside a long plank | A long plank
+board-ladder.jpg | A person carrying a ladder beside the boarded wall | The boarded wall
+board-holding-plank.jpg | Joel holding a plank on trestles | Joel with a plank
+early-gable.jpg | A boarded gable with its frame above, a person standing in front | A gable, boarded
+sunrise-on-site.jpg | Two people standing in low winter sun | Sunrise on site
+early-cladding.jpg | Boards going onto the house, a person on a ladder | Cladding
+{{< /gallery >}}
+
+### Wrapped in a heavy tarp for the winter
+
+{{< gallery dir="story" >}}
+early-wrapped-dusk.jpg | The house wrapped in white membrane at dusk with ladders | Wrapped at dusk
+tarp-wrapped.jpg | The house wrapped in a heavy tarp among bare trees | Wrapped
+tarp-wrapped-2.jpg | The wrapped house with people walking by | Wrapped, from the front
+tarp-climbing.jpg | A person working on the tarp-covered roof | On the roof
+tarp-ladder.jpg | People on ladders against the tarped house | Ladders
+tarp-roof.jpg | The tarp beside the boarded wall | Tarp and boards
+tarp-walkers.jpg | People beside the tarped house | At the house
+{{< /gallery >}}
+
+### Layers of foam
+
+{{< gallery dir="story" >}}
+foam-board.jpg | Joel cutting rigid foam board | Foam board
+foam-cutting.jpg | Joel cutting foam with a circular saw | Cutting foam
+foam-wall.jpg | Foam going onto the house wall | Foam on the wall
+foam-layers.jpg | Layers of foam and membrane at a corner | Layers
+foam-window.jpg | A window opening framed in foam board and tape | A window opening
+foam-panel.jpg | Carrying a foam panel to the house | A panel
+foam-clad.jpg | The house clad in foam board | In foam
+foam-ladder.jpg | A ladder against the foam-clad house | The roof, in foam
+foam-propped.jpg | The foam-clad house propped with timbers in a meadow | Propped
+foam-meadow.jpg | The house in a meadow with the sauna behind | House and sauna
+{{< /gallery >}}
+
+### Plywood
+
+{{< gallery dir="story" >}}
+plywood-two-people.jpg | Two people beside the plywood-clad house | The plywood on
 house-plywood-clad.jpg | The house clad in plywood among trees | Clad in plywood
-shingling-with-nailer.jpg | Joel shingling with a nailer | Shingling
+{{< /gallery >}}
+
+### Ice and water shield
+
+{{< gallery dir="story" >}}
+iw-ladder.jpg | A person on a ladder beside the membrane-covered house | The membrane going on
+iw-roof.jpg | A person working on the roof membrane | On the roof
+iw-working.jpg | A person on the roof with a ladder | Working on the roof
+iw-eave.jpg | Joel at an eave beside a ladder | At the eave
+iw-scaffold.jpg | Scaffold and ladder against the membrane-covered house | Scaffold
+iw-rocks.jpg | The membrane-covered house among rocks | Among the rocks
+iw-through-trees.jpg | The house seen through trees | Through the trees
+{{< /gallery >}}
+
+### Cedar shingles
+
+{{< gallery dir="story" >}}
+shingles-ladders.jpg | The shingled house with ladders | Shingled
+shingles-below.jpg | Cedar shingles seen from below | Cedar shingles
+shingles-corner.jpg | Shingling at a roof corner | Shingling
+shingling-with-nailer.jpg | Joel shingling with a nailer | Joel shingling
+shingles-selfie.jpg | A person smiling at the camera beside shingling work | Shingling
+shingles-roof.jpg | A shingled roof peak seen from above | The roof peak
+shingles-roof-2.jpg | The shingled roof peak seen from above | The roof peak
+{{< /gallery >}}
+
+### Elsewhere in the house
+
+{{< gallery dir="story" >}}
 tiled-room.jpg | The house bathroom tiled in dark green | The bathroom
 joel-on-site.jpg | Joel on site | Joel
 {{< /gallery >}}
