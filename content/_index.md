@@ -10,11 +10,11 @@ draft: false
 
 <div class="fr-cards">
 
-{{< card href="/forest-run/" img="tree_runner.jpg" title="Forest Run" more="What we do" >}}
+{{< card href="/forest-run/" img="house/house-and-sauna-in-woods.jpg" title="Forest Run" more="What we do" >}}
 A non-profit for fitness and wellness: free training, running and learning in the woods.
 {{< /card >}}
 
-{{< card href="/build/" img="house/house-and-sauna-in-woods.jpg" title="The Build" more="See the build" >}}
+{{< card href="/build/" img="house/house-roofing-progress.jpg" title="The Build" more="See the build" >}}
 Icosahedron houses, Joel's design, the drawings, the photos, and the book that is on its way.
 {{< /card >}}
 

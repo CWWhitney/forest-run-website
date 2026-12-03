@@ -5,13 +5,9 @@ aliases: ["/collective/"]
 draft: false
 ---
 
-<p class="lead-in">Forest Run is a non-profit for fitness and wellness. It is a place in the Maine woods to move, learn and recover, and the things we host and teach here are free.</p>
+<p class="lead-in">Running, training and wellness, shared freely. Cory, a running coach and ultra runner, leads the training. Joel's buildings give us somewhere calm to gather, warm up and rest.</p>
 
-{{< img src="tree_runner.jpg" alt="A runner among trees" >}}
-
-## What it is for
-
-Running, training and wellness, shared freely. Cory, a running coach and ultra runner, leads the training. Joel's buildings give us somewhere calm to gather, warm up and rest.
+{{< img src="house/house-and-sauna-in-woods.jpg" alt="The icosahedron house and the sauna among the trees" class="fr-small" >}}
 
 ## What we do
 

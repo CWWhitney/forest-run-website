@@ -21,9 +21,8 @@ theme = "beautifulhugo"
   admin_email = "admin@forestrun.org"
   bookings_email = "booking@forestrun.org"
   facebook = "https://www.facebook.com/profile.php?id=100086437062759"
-  logo = "images/Logo_circle_white.png"
+  logo = "images/logo-circle.png"
   favicon = "images/Logo_Circle_Black.png"
-  banner = "images/Logo_Banner.png"
   subtitle = "Camden, Maine · Fitness · Build · Sauna"
   mainSections = []
   socialShare = false
