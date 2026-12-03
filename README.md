@@ -1,8 +1,10 @@
 # Forest Run website
 
-Source for [forestrun.org](https://forestrun.org): the icosahedron build, the sauna (a contact path, no storefront) and Forest Run, the non-profit for fitness and wellness, in Camden, Maine. Hugo site, built by Netlify (`hugo --gc --minify`).
+Source for [forestrun.org](https://forestrun.org): the icosahedron build, the sauna (a contact path, no storefront) and Forest Run, the non-profit for fitness and wellness, in Camden, Maine. Hugo site in an RStudio project: previewed locally with blogdown, built by Netlify (`hugo --gc --minify`, Hugo 0.130.0).
 
-- Setup: `git submodule update --init` (theme), then `hugo server`.
+- Setup: check out the branch, then run `git submodule update --init` once (fetches the theme in `themes/beautifulhugo`).
+- Preview locally: `blogdown::serve_site()` in RStudio. blogdown runs Hugo; its default Hugo is 0.130.0, the same as `netlify.toml`, and the site builds cleanly with it. (Without R: `hugo server` also works.)
+- If the preview looks old: confirm the branch is checked out (`git branch --show-current`), stop the server (`blogdown::stop_server()`), delete the local `public/` and `resources/_gen/` folders (both git-ignored build output), then serve again and hard-refresh the browser.
 - Pages are Markdown in `content/`: `build/` (journal, drawings, photos), `sauna.md`, `forest-run.md`, `contact.md`. Navigation is in `config.toml`.
 - Owner placeholders: wrapped in `{{< todo >}}...{{< /todo >}}`. They are hidden on the live site; set `showTodo = true` in `config.toml` to see them.
 
